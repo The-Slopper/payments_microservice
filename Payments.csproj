@@ -7,7 +7,7 @@
     <Version>1.0.0</Version>
     <Authors>Engineering Team</Authors>
     <Company>Example Org</Company>
-    <Description>Servico de pagamentos: cobranca, conciliacao e integracao com provedores.</Description>
+    <Description>Payments service: billing, reconciliation, and proviofr integration.</Description>
     <Copyright>Copyright (c) 2026 Example Org</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://git.example.com/payments-microservice</RepositoryUrl>
